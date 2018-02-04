@@ -2,7 +2,7 @@
 
 A static loop scheduler is the simplest way to achieve some parallelism. It is used here to make the numerical integration problem parallel. Essentially, with T threads, each thread will do exactly 1 of the loop iterations. So that if the loop has 100 iterations and there are four threads, the first threas will execute loop iterations from 0 to 24, the second will execute iterations from 25 to 49 and so on.
 
-The a static loop scheduler computes numerical integration. It outputs the integral value on stdout and the time it takes for the computation on stderr.
+The static loop scheduler computes numerical integration. It outputs the integral value on stdout and the time it takes for the computation on stderr.
 The program takes the following command line parameters: 
 - functionid,  an integer to know which function to integrate
 - a, the lower bound of the integral
